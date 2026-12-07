@@ -59,7 +59,7 @@
    }
   ],
   "por_sector": {
-   "Industrias extractivas (excepto construcción)": [
+   "Industria": [
     {
      "t": "2012",
      "v": 8.0
@@ -1545,5 +1545,5 @@
  ],
  "fuente": "INE · DIRCE, empresas por municipio (tabla 4721) · IECA/BADEA, afiliaciones por régimen (consulta 876) · Ministerio de Hacienda, deuda viva de las entidades locales",
  "ambito": "municipal",
- "actualizado": "2026-11-25T16:43:16Z"
+ "actualizado": "2026-12-07T08:36:54Z"
 }

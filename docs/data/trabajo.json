@@ -1668,14 +1668,6 @@
  "afiliacion": {
   "serie_total": [
    {
-    "t": "2024-11",
-    "min": 2663,
-    "max": 2963,
-    "exacto": false,
-    "celdas_censuradas": 75,
-    "celdas_vacias": 0
-   },
-   {
     "t": "2024-12",
     "min": 2661,
     "max": 2989,
@@ -1853,14 +1845,6 @@
    }
   ],
   "serie_turistico": [
-   {
-    "t": "2024-11",
-    "min": 529,
-    "max": 549,
-    "exacto": false,
-    "celdas_censuradas": 5,
-    "celdas_vacias": 0
-   },
    {
     "t": "2024-12",
     "min": 509,
@@ -2625,7 +2609,7 @@
   "ultimo_mes": "2026-10",
   "ruptura_cnae": "2026-01",
   "nota_censura": "Los valores entre 1 y 4 se publican como «<5». Los totales se expresan como intervalo [mínimo observado, mínimo + 4 × número de celdas censuradas].",
-  "celdas_censuradas_acumuladas": 1746
+  "celdas_censuradas_acumuladas": 1671
  },
  "paro_anual_ieca": {
   "por_edad": {
@@ -2643,5 +2627,5 @@
  },
  "fuente": "SEPE · datos abiertos de paro y contratos por municipios · Seguridad Social · Afiliados por municipios CNAE 2D · IECA/BADEA",
  "ambito": "municipal",
- "actualizado": "2026-11-25T16:43:16Z"
+ "actualizado": "2026-12-07T08:36:54Z"
 }

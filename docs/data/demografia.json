@@ -2,10 +2,6 @@
  "padron": {
   "total": [
    {
-    "t": "1996",
-    "v": 1721.0
-   },
-   {
     "t": "1998",
     "v": 1710.0
    },
@@ -116,13 +112,13 @@
    {
     "t": "2025",
     "v": 9472.0
+   },
+   {
+    "t": "2026",
+    "v": 9806.0
    }
   ],
   "hombres": [
-   {
-    "t": "1996",
-    "v": 855.0
-   },
    {
     "t": "1998",
     "v": 836.0
@@ -234,13 +230,13 @@
    {
     "t": "2025",
     "v": 4732.0
+   },
+   {
+    "t": "2026",
+    "v": 4850.0
    }
   ],
   "mujeres": [
-   {
-    "t": "1996",
-    "v": 866.0
-   },
    {
     "t": "1998",
     "v": 874.0
@@ -352,6 +348,10 @@
    {
     "t": "2025",
     "v": 4740.0
+   },
+   {
+    "t": "2026",
+    "v": 4956.0
    }
   ]
  },
@@ -4701,8 +4701,8 @@
   ]
  },
  "poblacion_actual": {
-  "t": "2025",
-  "v": 9472.0
+  "t": "2026",
+  "v": 9806.0
  },
  "atlas_demografia": {
   "edad_media": [
@@ -5315,6 +5315,10 @@
    {
     "t": "2024",
     "v": 485.0
+   },
+   {
+    "t": "2025",
+    "v": 393.0
    }
   ],
   "exterior": [
@@ -5333,6 +5337,10 @@
    {
     "t": "2024",
     "v": 411.0
+   },
+   {
+    "t": "2025",
+    "v": 420.0
    }
   ],
   "interior": [
@@ -5351,6 +5359,10 @@
    {
     "t": "2024",
     "v": 74.0
+   },
+   {
+    "t": "2025",
+    "v": -27.0
    }
   ]
  },
@@ -8039,5 +8051,5 @@
  },
  "fuente": "INE · Cifras oficiales de población (tabla 2882), Padrón por nacionalidad (tablas 33571 y 33572), por edad (33570) y por lugar de nacimiento (33574), Atlas de Distribución de Renta de los Hogares (tablas 30825, 30826 y 30832) e índice de Gini y P80/P20 (tabla 37677), Estadística de Migraciones y Cambios de Residencia (tabla 69767) · IECA/SIMA, ficha municipal completa (población extranjera posterior a 2022, movimiento natural, vivienda, consumo eléctrico y presupuesto) · Datosmacro (Expansión), renta declarada por municipios, que republica la estadística de declarantes del IRPF de la AEAT",
  "ambito": "municipal",
- "actualizado": "2026-11-25T16:43:16Z"
+ "actualizado": "2026-12-07T08:36:54Z"
 }
