@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T08:36:54Z",
+ "generado": "2026-12-14T23:13:36Z",
  "series_revisadas": 18,
  "series": [
   "atlas.edad_media",
@@ -75,14 +75,8 @@
    "tipo": "meses_ausentes",
    "detalle": "2 meses sin dato: 2020-05, 2020-06",
    "gravedad": "aviso"
-  },
-  {
-   "serie": "hacienda.deuda_viva",
-   "tipo": "serie_vacia",
-   "detalle": "la fuente no devolvió ningún punto",
-   "gravedad": "error"
   }
  ],
- "errores": 1,
+ "errores": 0,
  "avisos": 9
 }

@@ -828,6 +828,24 @@
      "servicios": 132,
      "sin_empleo_anterior": 12
     }
+   },
+   {
+    "t": "2026-11",
+    "total": 171,
+    "hombres": 54,
+    "mujeres": 109,
+    "edad": {
+     "menor25": 0,
+     "de25a44": 61,
+     "mayor45": 102
+    },
+    "sectores": {
+     "agricultura": 0,
+     "industria": 5,
+     "construccion": 11,
+     "servicios": 141,
+     "sin_empleo_anterior": 13
+    }
    }
   ],
   "comparativa": [
@@ -1106,6 +1124,12 @@
     "espana": 2419035,
     "andalucia": 539034,
     "malaga": 99214
+   },
+   {
+    "t": "2026-11",
+    "espana": 2414783,
+    "andalucia": 530839,
+    "malaga": 99571
    }
   ]
  },
@@ -1661,6 +1685,18 @@
      "industria": 0,
      "construccion": 37,
      "servicios": 94
+    }
+   },
+   {
+    "t": "2026-11",
+    "total": 172,
+    "indefinidos": 105,
+    "temporales": 64,
+    "sectores": {
+     "agricultura": 0,
+     "industria": 10,
+     "construccion": 74,
+     "servicios": 86
     }
    }
   ]
@@ -2627,5 +2663,5 @@
  },
  "fuente": "SEPE · datos abiertos de paro y contratos por municipios · Seguridad Social · Afiliados por municipios CNAE 2D · IECA/BADEA",
  "ambito": "municipal",
- "actualizado": "2026-12-07T08:36:54Z"
+ "actualizado": "2026-12-14T23:13:36Z"
 }

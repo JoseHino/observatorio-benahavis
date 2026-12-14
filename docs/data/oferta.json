@@ -1,13 +1,13 @@
 {
  "rta": {
-  "total_inscripciones": 2272,
-  "plazas_totales": 15264,
-  "plazas_alojamiento": 15264,
+  "total_inscripciones": 2273,
+  "plazas_totales": 15270,
+  "plazas_alojamiento": 15270,
   "por_tipo": {
    "Vivienda de uso turístico": {
-    "establecimientos": 2261,
-    "plazas": 14369,
-    "unidades": 6625
+    "establecimientos": 2262,
+    "plazas": 14375,
+    "unidades": 6628
    },
    "Vivienda turística de alojamiento rural": {
     "establecimientos": 6,
@@ -110,7 +110,7 @@
    },
    {
     "t": "2026",
-    "v": 99
+    "v": 100
    }
   ],
   "acumulado_altas": [
@@ -180,7 +180,7 @@
    },
    {
     "t": "2026",
-    "v": 2272
+    "v": 2273
    }
   ],
   "puntos": [
@@ -18001,7 +18001,7 @@
     "lon": -5.033434
    }
   ],
-  "alojamientos_sin_coordenadas": 42,
+  "alojamientos_sin_coordenadas": 43,
   "alojamientos_coordenada_erronea": 3,
   "crs_origen": "EPSG:25830",
   "crs_puntos": "EPSG:4326"
@@ -18227,5 +18227,5 @@
  "advertencia": "El Registro de Turismo de Andalucía mide oferta inscrita administrativamente; la estadística experimental del INE mide oferta anunciada en plataformas de intermediación. Miden universos distintos y no deben compararse ni sumarse.",
  "fuente": "Junta de Andalucía · OpenRTA · e INE · Viviendas turísticas (tablas 39363 y 39366)",
  "ambito": "municipal",
- "actualizado": "2026-12-07T08:36:54Z"
+ "actualizado": "2026-12-14T23:13:36Z"
 }
