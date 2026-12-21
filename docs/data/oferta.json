@@ -1,13 +1,13 @@
 {
  "rta": {
-  "total_inscripciones": 2273,
-  "plazas_totales": 15270,
-  "plazas_alojamiento": 15270,
+  "total_inscripciones": 2277,
+  "plazas_totales": 15300,
+  "plazas_alojamiento": 15300,
   "por_tipo": {
    "Vivienda de uso turístico": {
-    "establecimientos": 2262,
-    "plazas": 14375,
-    "unidades": 6628
+    "establecimientos": 2266,
+    "plazas": 14405,
+    "unidades": 6642
    },
    "Vivienda turística de alojamiento rural": {
     "establecimientos": 6,
@@ -110,7 +110,7 @@
    },
    {
     "t": "2026",
-    "v": 100
+    "v": 104
    }
   ],
   "acumulado_altas": [
@@ -180,7 +180,7 @@
    },
    {
     "t": "2026",
-    "v": 2273
+    "v": 2277
    }
   ],
   "puntos": [
@@ -12425,7 +12425,7 @@
     "lon": -4.997385
    },
    {
-    "nombre": "LOS OLIVOS",
+    "nombre": "LA QUINTA ADMINISTRACION/LOS OLIVOS",
     "tipo": "Vivienda de uso turístico",
     "categoria": "",
     "plazas": 8,
@@ -17999,9 +17999,25 @@
     "plazas": 9,
     "lat": 36.498706,
     "lon": -5.033434
+   },
+   {
+    "nombre": "MONTE MAYOR Nº 4",
+    "tipo": "Vivienda de uso turístico",
+    "categoria": "",
+    "plazas": 10,
+    "lat": 36.518832,
+    "lon": -5.069791
+   },
+   {
+    "nombre": "LA ALQUERIA",
+    "tipo": "Vivienda de uso turístico",
+    "categoria": "",
+    "plazas": 10,
+    "lat": 36.492162,
+    "lon": -5.02258
    }
   ],
-  "alojamientos_sin_coordenadas": 43,
+  "alojamientos_sin_coordenadas": 45,
   "alojamientos_coordenada_erronea": 3,
   "crs_origen": "EPSG:25830",
   "crs_puntos": "EPSG:4326"
@@ -18227,5 +18243,5 @@
  "advertencia": "El Registro de Turismo de Andalucía mide oferta inscrita administrativamente; la estadística experimental del INE mide oferta anunciada en plataformas de intermediación. Miden universos distintos y no deben compararse ni sumarse.",
  "fuente": "Junta de Andalucía · OpenRTA · e INE · Viviendas turísticas (tablas 39363 y 39366)",
  "ambito": "municipal",
- "actualizado": "2026-12-14T23:13:36Z"
+ "actualizado": "2026-12-21T13:28:04Z"
 }

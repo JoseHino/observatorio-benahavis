@@ -2042,7 +2042,7 @@
     {
      "t": "2025",
      "Empresas Directorio Cnae93": null,
-     "Empresas Directorio Cnae09": 1134.0
+     "Empresas Directorio Cnae09": 1123.0
     }
    ],
    "De 3 a 5 empleados": [
@@ -2184,7 +2184,7 @@
     {
      "t": "2025",
      "Empresas Directorio Cnae93": null,
-     "Empresas Directorio Cnae09": 50.0
+     "Empresas Directorio Cnae09": 49.0
     }
    ],
    "De 6 a 19 empleados": [
@@ -2326,7 +2326,7 @@
     {
      "t": "2025",
      "Empresas Directorio Cnae93": null,
-     "Empresas Directorio Cnae09": 37.0
+     "Empresas Directorio Cnae09": 38.0
     }
    ],
    "De 20 a 49 empleados": [
@@ -2662,7 +2662,7 @@
     {
      "t": "2025",
      "Empresas Directorio Cnae93": null,
-     "Empresas Directorio Cnae09": 1231.0
+     "Empresas Directorio Cnae09": 1220.0
     }
    ],
    "De 50 a 99 empleados": [
@@ -4455,5 +4455,5 @@
  "nota": "Mismas variables que la ficha municipal del IECA, pero con su serie. La ficha (smex99.xls) solo publica el último valor de cada una; el histórico está en BADEA, el banco de datos del propio IECA, que obliga a pedir año por año.",
  "fuente": "IECA · BADEA, consultas del Sistema de Información Multiterritorial de Andalucía (SIMA)",
  "ambito": "municipal",
- "actualizado": "2026-12-14T23:13:36Z"
+ "actualizado": "2026-12-21T13:28:04Z"
 }
